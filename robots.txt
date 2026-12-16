@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cabindivider57.github.io/total-war-warhammer-mod-manager-fix/sitemap.xml
